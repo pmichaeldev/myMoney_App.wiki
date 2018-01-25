@@ -1,5 +1,6 @@
 **Date**
 January 18th
+
 **Participants**
 
 **Agenda**
