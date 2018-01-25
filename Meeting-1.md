@@ -20,7 +20,7 @@ Shunyu	Wang
 
 **Agenda**
 
-Meet everyone, exchange contacts, and organize next meeting
+Meet everyone, get to know each other's schedules, exchange contact information, and prepare for next week's meeting.
 
 **Outcome**
 
