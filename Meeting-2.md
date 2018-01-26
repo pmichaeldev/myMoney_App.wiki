@@ -27,8 +27,8 @@ It was the group's second meeting. While not everyone could make it (due to work
 
 **Roles**
 
-Organizers: Giulia, Phil, Sabrina, Tobi
+Organizers: Giulia, Phil, Tobi
 
-Documenters: Damian, Ramez, Zain, Alissa, Melanie, Shunyu, Jason
+Documenters: Damian, Ramez, Zain, Alissa, Melanie
 
-Coders: Steven, Johnny
+Coders: Steven, Johnny, Jason, Sabrina, Shunyu
