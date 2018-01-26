@@ -31,4 +31,6 @@ Organizers: Giulia, Phil, Johnny
 
 Documenters: Damian, Ramez, Zain, Alissa, Melanie
 
-Coders: Sabrina, Shunyu, Steven, Tobi, Jason
+Coders: Sabrina, Shunyu, Tobi, Jason
+
+QA: Steven
