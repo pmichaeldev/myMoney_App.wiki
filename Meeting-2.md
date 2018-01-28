@@ -17,13 +17,14 @@ Shunyu	Wang
 
 **Agenda**
 
+Assign role to every group member.
 Begin discussing the features and functionalities that our application would need.
-
 Additionally, draw the Domain Model and create the Use Cases.
 
 **Outcome**
 
-It was the group's second meeting. While not everyone could make it (due to work, other classes, etc.), we managed to get through creating a solid draft for the Domain Model, and have created our Use Cases. Additionally, roles are finalized.
+It was the group's second meeting. While not everyone could make it (due to work, other classes, etc.), we managed to get through creating a solid draft for the Domain Model. We validated it with Sonia, our lab instructor and decided to work on the application that supports basic money management. 
+We created three basic Use Cases that describe the basic functionality of the application.
 
 **Roles**
 
