@@ -12,11 +12,12 @@ Show progress of Iteration 1 to TA, discuss domain model, preparation for comple
 
 **Outcome**
 
+Coders:
 Deposit use case: Sabrina
 Withdraw use case: Jason
 Display use case: Shunyu
 
-*Documenters: *
+Documenters: 
 User Requirement Document
 
 Ramez:
