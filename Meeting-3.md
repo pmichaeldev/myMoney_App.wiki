@@ -1,22 +1,22 @@
-Date
+**Date**
 
 February 1st
 
-Participants
+**Participants**
 
 Jason Kalec, Zain Farookhi, Ramez Nicolas Nahas, Giulia	Gaudio, Sabrina	D'Mello, Johnny	Mak, Philip Michael, Steven	Tucci, Melanie Damilig, Shunyu Wang, Tobi Decary-L, Damian Kazior, Alissa Bellerose
 
-Agenda
+**Agenda**
 
 Show progress of Iteration 1 to TA, discuss domain model, preparation for completion of requirements document, send preliminary requirements document to TA for review
 
-Outcome
+**Outcome**
 
 Deposit use case: Sabrina
 Withdraw use case: Jason
 Display use case: Shunyu
 
-Documenters: 
+*Documenters: *
 User Requirement Document
 
 Ramez:
@@ -44,7 +44,7 @@ Zain:
 12. References
 
 
-Roles:
+**Roles:**
 
 Organizers: Giulia, Phil, Tobi
 
