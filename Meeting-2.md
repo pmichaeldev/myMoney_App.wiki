@@ -4,7 +4,7 @@ January 25th
 
 **Participants**
 
-Jason Kalec, Zain Farookhi, Ramez Nicolas Nahas, Giulia	Gaudio, Sabrina	D'Mello, Johnny	Mak, Philip Michael, Steven	Tucci, Melanie Damilig, Shunyu Wang, Tobi Decary-L
+Jason Kalec, Zain Farookhi, Ramez Nicolas Nahas, Giulia	Gaudio, Sabrina	D'Mello, Johnny	Mak, Philip Michael, Steven	Tucci, Melanie Damilig, Shunyu Wang, Tobi Decary-L, Damian Kazior, Alissa Bellerose
 
 **Agenda**
 
