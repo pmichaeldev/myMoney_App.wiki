@@ -11,6 +11,7 @@ Jason Kalec, Zain Farookhi, Giulia Gaudio, Sabrina D'Mello, Johnny Mak, Philip M
 Delegate roles for iteration 2
 
 **Outcome**
+
 We retrospected on our last iteration and talked about the feedback that the Lab instructor gave us. 
 Roles were delegated:
 
