@@ -1,16 +1,16 @@
-Date
+**Date**
 
 March 1st
 
-Participants
+**Participants**
 
-Jason Kalec, Zain Farookhi, Giulia Gaudio, Sabrina D'Mello, Johnny Mak, Philip Michael, Steven Tucci, Melanie
+Jason Kalec, Zain Farookhi, Giulia Gaudio, Sabrina D'Mello, Johnny Mak, Philip Michael, Steven Tucci, Melanie Damilig
 
-Agenda
+**Agenda**
 
 Delegate roles for iteration 2
 
-Outcome
+**Outcome**
 We retrospected on our last iteration and talked about the feedback that the Lab instructor gave us. 
 Roles were delegated:
 
