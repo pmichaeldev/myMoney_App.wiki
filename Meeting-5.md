@@ -16,9 +16,12 @@ We retrospected on our last iteration and talked about the feedback that the Lab
 Roles were delegated:
 
 Organizer: Damian
-Documenter:  giulia, sabrina,  johnny, steven, jason
-Coders: phil, zain 
-QA: shunyu
+
+Documenter:  Giulia, Sabrina, Johnny, Steven, Jason
+
+Coders: Philip, Zain, Tobi, Melanie, Ramez, Alissa
+ 
+QA: Shunyu
 
 
 
