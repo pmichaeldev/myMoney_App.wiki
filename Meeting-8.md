@@ -1,6 +1,6 @@
 Date
 
-March 6th
+March 13th
 
 Participants
 
