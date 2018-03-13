@@ -8,7 +8,7 @@ Zain Farookhi, Philip Michael, Melanie Damilig, Ramez Nicolas Nahas, Tobi Decary
 
 Agenda
 
-A voice meeting on Discord.
+A voice meeting on Discord. Meeting was recorded so that everyone could listen to what was discussed.
 
 Goal is to get updates on GUI and documentation.
 
