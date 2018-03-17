@@ -4,7 +4,7 @@ March 1st
 
 **Participants**
 
-Jason Kalec, Zain Farookhi, Giulia Gaudio, Sabrina D'Mello, Johnny Mak, Philip Michael, Steven Tucci, Melanie Damilig
+Jason Kalec, Zain Farookhi, Giulia Gaudio, Sabrina D'Mello, Johnny Mak, Philip Michael, Steven Tucci, Damian Kazior, Melanie Damilig
 
 **Agenda**
 
