@@ -1,18 +1,18 @@
-Date
+**Date**
 
 March 8th
 
-Participants
+**Participants**
 
 Giulia, Johnny, Steven, Jason, Sabrina.
 
-Agenda
+**Agenda**
 
 A documenters exclusive meeting in person.
 
 Goal is to discuss the document and distribute tasks.
 
-Outcome
+**Outcome**
 
 Giulia: Part 1 and Part 2 Diagrams
 
