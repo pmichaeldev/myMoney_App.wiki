@@ -4,7 +4,7 @@ March 15th
 
 **Participants:**
 
-Alissa Bellerose, Melanie Damilig, Sabrina D’Mello, Zain Farookhi, Giulia Gaudio, Jason Kalec, Johnny Mak, Philip Michael, Ramez Nicolas Nahas, Steven Tucci, Shunyu Wang
+Alissa Bellerose, Melanie Damilig, Sabrina D’Mello, Zain Farookhi, Giulia Gaudio, Jason Kalec, Johnny Mak, Philip Michael, Ramez Nicolas Nahas, Steven Tucci, Shunyu Wang, Damian Kazior
 
 **Agenda:**
 
